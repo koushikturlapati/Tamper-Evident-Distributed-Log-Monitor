@@ -1,0 +1,17 @@
+[
+  {
+    "symbol": "RELIANCE",
+    "price": 1520.50,
+    "volume": 12000
+  },
+  {
+    "symbol": "TCS",
+    "price": 3450.25,
+    "volume": 8500
+  },
+  {
+    "symbol": "INFY",
+    "price": 1850.75,
+    "volume": 10000
+  }
+]
